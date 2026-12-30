@@ -9,7 +9,7 @@ Conecta o Claude ao sistema Metre da sua loja.
 - `financeiro-fiscal`: contas, NFC-e e NF-e
 - `banco`: saldos, extratos, depósitos, saques e transferências
 - `gestao-consultoria`: painel executivo, CMV, Prime Cost, DRE, diagnóstico e plano de ação
-- `auditoria`: cancelamentos, descontos, estornos, quebras de caixa e alterações de cadastro
+- `auditoria`: totais de cancelamentos, descontos e estornos, quebras de caixa e alterações de cadastro
 - `conectar`: ajuda para conectar
 
 ## Configuração
