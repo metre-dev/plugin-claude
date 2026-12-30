@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "metre": {
+      "type": "http",
+      "url": "${user_config.metre_url}",
+      "headers": { "Authorization": "Bearer ${user_config.metre_token}" }
+    }
+  }
+}

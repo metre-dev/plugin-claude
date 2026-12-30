@@ -1,0 +1,24 @@
+{
+  "name": "metre",
+  "displayName": "Metre",
+  "version": "0.2.0",
+  "description": "Consulte e opere o sistema Metre pelo Claude: vendas, produtos, pedidos, mesas, financeiro, fiscal, banco, gestão e auditoria.",
+  "author": { "name": "Metre Sistemas" },
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["metre", "restaurante", "pdv", "nfce", "vendas", "gestao", "auditoria"],
+  "userConfig": {
+    "metre_url": {
+      "type": "string",
+      "title": "Endereço do Metre",
+      "description": "URL do MCP da sua loja, ex.: https://sua-loja.gestormetre.com/mcp",
+      "required": true
+    },
+    "metre_token": {
+      "type": "string",
+      "title": "Token de acesso",
+      "description": "Token da sua loja, fornecido pelo Metre",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
