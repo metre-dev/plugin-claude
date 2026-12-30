@@ -14,10 +14,10 @@ Conecta o Claude ao sistema Metre da sua loja.
 
 ## Configuração
 
-Você precisa do endereço da loja (`https://sua-loja.gestormetre.com/mcp`) e do token.
+Você precisa do **token de conexão** da loja, no formato `loja~token` (por exemplo `empresa1~abc123`). O endereço é único: `https://mcp.gestormetre.com/mcp`.
 
-- **Aplicativo Claude:** adicione um conector personalizado com o endereço e o cabeçalho `Authorization: Bearer SEU_TOKEN`.
-- **Claude Code:** informe os dois valores na configuração do plugin.
+- **Aplicativo Claude:** adicione um conector personalizado com o endereço `https://mcp.gestormetre.com/mcp` e o cabeçalho `Authorization: Bearer loja~token`.
+- **Claude Code:** informe o token de conexão na configuração do plugin.
 
 O servidor precisa ser acessível pela internet com HTTPS.
 

@@ -1,24 +1,28 @@
 {
   "name": "metre",
   "displayName": "Metre",
-  "version": "0.2.1",
+  "version": "0.3.1",
   "license": "SEE LICENSE IN LICENSE",
   "privacyPolicyUrl": "https://metresistemas.com.br/termos/aviso-de-privacidade.html",
   "description": "Consulte e opere o sistema Metre pelo Claude: vendas, produtos, financeiro, fiscal, banco, gestão e auditoria.",
-  "author": { "name": "Metre Sistemas" },
+  "author": {
+    "name": "Metre Sistemas"
+  },
   "icon": "./.claude-plugin/icon.png",
-  "keywords": ["metre", "restaurante", "pdv", "nfce", "vendas", "gestao", "auditoria"],
+  "keywords": [
+    "metre",
+    "restaurante",
+    "pdv",
+    "nfce",
+    "vendas",
+    "gestao",
+    "auditoria"
+  ],
   "userConfig": {
-    "metre_url": {
-      "type": "string",
-      "title": "Endereço do Metre",
-      "description": "URL do MCP da sua loja, ex.: https://sua-loja.gestormetre.com/mcp",
-      "required": true
-    },
     "metre_token": {
       "type": "string",
-      "title": "Token de acesso",
-      "description": "Token da sua loja, fornecido pelo Metre",
+      "title": "Token de conexão",
+      "description": "Token de conexão da sua loja no formato loja~token, fornecido pelo Metre",
       "required": true,
       "sensitive": true
     }

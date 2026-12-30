@@ -2,7 +2,7 @@
   "mcpServers": {
     "metre": {
       "type": "http",
-      "url": "${user_config.metre_url}",
+      "url": "https://mcp.gestormetre.com/mcp",
       "headers": { "Authorization": "Bearer ${user_config.metre_token}" }
     }
   }

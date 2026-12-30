@@ -15,7 +15,7 @@ O saldo segue a tela Controle Bancário: cheque emitido bloqueado não baixa o s
 
 ## Movimentar
 
-`propor_movimento_banco` aceita `deposito`, `saque`, `transferir_entre_contas`, `transferir_para_caixa` e `estornar`. Exige acesso com escrita.
+`registrar_movimento_banco` aceita `deposito`, `saque`, `transferir_entre_contas`, `transferir_para_caixa` e `estornar`. Grava na hora (`gravado=true` confirma). Exige acesso com escrita.
 
 1. Confirmar com o usuário conta, valor, data e tipo antes de gravar.
 2. **Depósito e saque exigem plano de contas.** Se faltar, a resposta traz `opcoes` reais. Apresentar as opções e deixar o usuário escolher a natureza (receita, aporte, rendimento, retirada, tarifa...). Nunca escolher sozinho.
