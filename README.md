@@ -27,15 +27,15 @@ O token pertence a um agente criado no Metre, e cada agente tem acessos marcados
 
 Mesmo com a ferramenta liberada, cada ação respeita as permissões do usuário que criou o agente.
 
+## Para onde vão os dados
+
+- O token de conexão é enviado só ao servidor MCP do Metre, `https://mcp.gestormetre.com/mcp`, que é da Metre Sistemas. Esse servidor o repassa ao sistema Metre da sua própria loja (`sua-loja.gestormetre.com`), também da Metre. Nenhum outro domínio recebe o token ou os dados.
+- Os dados consultados vêm do sistema Metre da sua loja e ficam na conversa com o Claude.
+- O plugin não instala pacotes nem outros plugins, não executa comandos e não altera nada no seu computador.
+- Toda gravação no Metre (lançamentos, cadastros, alterações de preço, movimentos de banco) só é feita depois que você confirma na conversa.
+
 ## Privacidade e licença
 
 Aviso de privacidade: https://metresistemas.com.br/termos/aviso-de-privacidade.html
 
 Uso restrito a clientes do Metre. Ver `LICENSE`.
-
-## Instalação pelo Claude Code
-
-```
-claude plugin marketplace add metre-dev/plugin-claude
-claude plugin install metre@metre-sistemas
-```

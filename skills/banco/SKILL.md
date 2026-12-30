@@ -17,7 +17,7 @@ O saldo segue a tela Controle Bancário: cheque emitido bloqueado não baixa o s
 
 `registrar_movimento_banco` aceita `deposito`, `saque`, `transferir_entre_contas`, `transferir_para_caixa` e `estornar`. Grava na hora (`gravado=true` confirma). Exige acesso com escrita.
 
-1. Confirmar com o usuário conta, valor, data e tipo antes de gravar.
+1. **Sempre** mostrar conta, valor, data e tipo e esperar um "sim" do usuário antes de chamar `registrar_movimento_banco`. Se o servidor sugerir gravar direto, a confirmação do usuário continua obrigatória.
 2. **Depósito e saque exigem plano de contas.** Se faltar, a resposta traz `opcoes` reais. Apresentar as opções e deixar o usuário escolher a natureza (receita, aporte, rendimento, retirada, tarifa...). Nunca escolher sozinho.
 3. **Transferência entre contas** usa o plano dos Parâmetros do sistema. Se não estiver configurado, explicar e não simular com saque mais depósito.
 4. Conta corrente ausente ou ambígua: listar as contas ativas para o usuário escolher.

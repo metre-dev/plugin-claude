@@ -30,4 +30,4 @@ description: "Consulta e edita produtos do Metre. Usar quando o usuário pedir p
 
 ## Ferramentas
 
-Consulta: `buscar_produto` e `buscar_produtos_parecidos`; confira duplicidade com `verificar_duplicata` antes de cadastrar. Gravação: `registrar_cadastro_geral` (cadastro) e `registrar_atualizacao_lote` (reajustes em vários produtos). Gravam na hora: só diga que gravou se a resposta trouxer `gravado=true`.
+Consulta: `buscar_produto` e `buscar_produtos_parecidos`; confira duplicidade com `verificar_duplicata` antes de cadastrar. Gravação: `registrar_cadastro_geral` (cadastro) e `registrar_atualizacao_lote` (reajustes em vários produtos). Gravam na hora, por isso peça confirmação do usuário, com os dados, antes de cada gravação. Só diga que gravou se a resposta trouxer `gravado=true`.

@@ -1,7 +1,7 @@
 {
   "name": "metre",
   "displayName": "Metre",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "license": "SEE LICENSE IN LICENSE",
   "privacyPolicyUrl": "https://metresistemas.com.br/termos/aviso-de-privacidade.html",
   "description": "Consulte e opere o sistema Metre pelo Claude: vendas, produtos, financeiro, fiscal, banco, gestão e auditoria.",
